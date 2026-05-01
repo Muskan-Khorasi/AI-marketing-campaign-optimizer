@@ -19,7 +19,9 @@ The system combines:
 
 - Cleans and preprocesses marketing campaign data
 - Handles missing values and categorical encoding
-- Feature engineering from raw campaign attributes
+- Performs feature engineering from raw campaign attributes
+
+---
 
 ### 🧹 Engineered Features
 
@@ -32,13 +34,15 @@ The system combines:
 
 ---
 
-### 🤖 Machine Learning Models
+### 🤖 Machine Learning Algorithms
 
-Trained and compared multiple models:
+The following models were trained and compared for performance:
 
-- Random Forest (primary model)
-- Gradient Boosting / XGBoost
-- Logistic Regression (baseline model)
+- 🌲 Random Forest Classifier (primary model for accuracy and feature importance)
+- 📈 Gradient Boosting Classifier (for improved predictive performance)
+- 📊 K-Nearest Neighbors (KNN) (distance-based comparison model)
+
+---
 
 ### 🎯 Prediction Tasks
 
@@ -52,7 +56,7 @@ Trained and compared multiple models:
 
 - Campaign performance prediction
 - Feature importance insights
-- Basic recommendation signals (budget, audience, timing)
+- Recommendation signals (budget, audience, timing)
 
 ---
 
@@ -72,7 +76,7 @@ The model provides insights such as:
 - Best performing customer segments
 - Campaign effectiveness score
 - Budget efficiency indicators
-- High-impact feature analysis
+- Key feature impact analysis
 
 ---
 
@@ -125,10 +129,11 @@ Using Amazon Web Services Bedrock:
 - Python
 - pandas
 - scikit-learn
+- numpy
 - joblib
-- FastAPI (planned)
-- AWS Bedrock (planned)
-- Django / Streamlit (optional frontend)
+- FastAPI (planned for API deployment)
+- AWS Bedrock (planned for LLM-powered insights)
+- Django / Streamlit (optional for dashboard / UI)
 
 ---
 
